@@ -69,7 +69,6 @@ public class EmployeeService {
             throw new ResourceNotFoundException("Employee not found with id: " + id);
         }
         repository.deleteById(id);
-        findAverage(5,6,7);
         log.info("Deleted employee with id={}", id);
     }
 
@@ -88,16 +87,6 @@ public class EmployeeService {
                 .salary(e.getSalary())
                 .createdAt(e.getCreatedAt())
                 .build();
-    }
-
-    public int findAverage(int a, int b, int c) {
-        int sum = 0;
-        sum = a + b + c;
-        int avg = sum / 3;
-
-        System.out.println("Average is: " + avg);
-
-        return avg;
     }
 
 }
